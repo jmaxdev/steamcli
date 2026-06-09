@@ -1,0 +1,36 @@
+{
+  "name": "@jmaxdev/steamcli",
+  "version": "1.0.1",
+  "description": "",
+  "type": "module",
+  "bin": {
+    "stmcli": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --minify --platform=node --format=esm --outfile=dist/index.js --banner:js=\"#!/usr/bin/env node\" --packages=external",
+    "dev": "kumo ts exec ./src/index.ts"
+  },
+  "keywords": [
+    "steam",
+    "steamcmd",
+    "steamcli",
+    "steamcmd-cli",
+    "steamcmd-wrapper"
+  ],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/jmaxdev/steamcli.git"
+  },
+  "packageManager": "pnpm@10.26.0",
+  "dependencies": {
+    "@clack/prompts": "^1.5.1",
+    "extract-zip": "^2.0.1",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "esbuild": "^0.28.0"
+  }
+}
