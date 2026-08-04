@@ -18,11 +18,7 @@ jobs:
           cache: true
 
       - name: Run Kumo CI Pipeline
-        run: kumo ci --format sarif > kumo-audit.sarif
+        run: kumo ci --format=sarif
 
-      - name: Upload Security Report to GitHub
-        uses: github/codeql-action/upload-sarif@v3
-        if: always()
-        with:
-          sarif_file: kumo-audit.sarif
+   
  
