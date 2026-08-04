@@ -8,6 +8,13 @@ on:
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
+    
+    # REQUIRED: Grants permission to upload SARIF reports to GitHub Security
+    permissions:
+      contents: read
+      security-events: write 
+      actions: read
+
     steps:
       - uses: actions/checkout@v4
 
@@ -18,11 +25,13 @@ jobs:
           cache: true
 
       - name: Run Kumo CI Pipeline
-        run: kumo ci --format=sarif > kumo-audit.sarif
+        # Using `jq .` filters out any plaintext banners/logs that Kumo 
+        # prints before or after the JSON payload
+        run: kumo ci --format=sarif | jq . > kumo-audit.sarif
 
       - name: Upload Security Report to GitHub
-        uses: github/codeql-action/upload-sarif@v3
+        # Updated to v4 to clear the deprecation warning
+        uses: github/codeql-action/upload-sarif@v4
         if: always()
         with:
           sarif_file: kumo-audit.sarif
- 
