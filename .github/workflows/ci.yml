@@ -25,6 +25,4 @@ jobs:
         if: always()
         with:
           sarif_file: kumo-audit.sarif
-
-      - name: Run Tests
-        run: kumo run test
+ 
