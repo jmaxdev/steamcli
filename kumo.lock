@@ -1,0 +1,533 @@
+lockfile_version: '1.0'
+config_hash: '9b258252b3381ddac237314c8b5dc37d3bc1468b97d0463855166b92d316ba7c'
+dependencies:
+  extract-zip: '2.0.1'
+  '@clack/prompts': '1.7.0'
+  picocolors: '1.1.1'
+  '@types/node': '26.1.2'
+  esbuild: '0.28.1'
+packages:
+  fast-string-width@3.0.2:
+    resolution:
+      tarball: https://registry.npmjs.org/fast-string-width/-/fast-string-width-3.0.2.tgz
+      shasum: '16dbabb491ce5585b5ecb675b65c165d71688eeb'
+      size: 0
+      unpackedSize: 3515
+      signatures:
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEQCIFYXHg1hrsnD4wkmvSM4Y4SvgZ2P+I2V8AZrIbVFFIoBAiAgfkc+2iTS4/G8UrkjDhAwplFU4+ylOcyeo8udErKbcQ==
+      npm-signature: null
+      attestations: null
+    dependencies:
+      fast-string-truncated-width: ^3.0.2
+    bin: null
+    scripts:
+      compile:watch: tsex compile --watch
+      test: tsex test
+      clean: tsex clean
+      test:watch: tsex test --watch
+      prepublishOnly: tsex prepare
+      compile: tsex compile
+    optional_dependencies: null
+    published_at: '2025-09-30T10:31:05.462Z'
+  '@types/yauzl@2.10.3':
+    resolution:
+      tarball: https://registry.npmjs.org/@types/yauzl/-/yauzl-2.10.3.tgz
+      shasum: e9b2808b4f109504a03cda958259876f61017999
+      size: 0
+      unpackedSize: 6106
+      signatures:
+      - keyid: SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA
+        sig: MEUCIQC9ON0PZ/mUovi6yDhjohwP2WUta6xxurcPd48b6SUefgIgNMKZVGUmeOx2zT0gLRys/MviRgCEtJ5xr4GJ+Fu47M8=
+      npm-signature: null
+      attestations: null
+    dependencies:
+      '@types/node': '*'
+    bin: null
+    scripts: {}
+    optional_dependencies: null
+    published_at: '2023-11-07T19:39:07.953Z'
+  debug@4.4.3:
+    resolution:
+      tarball: https://registry.npmjs.org/debug/-/debug-4.4.3.tgz
+      shasum: c6ae432d9bd9662582fce08709b038c58e9e3d6a
+      size: 0
+      unpackedSize: 42793
+      signatures:
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEQCICInafSZ+sajZhfNPQj8Qh6jqz8p8TN8EukVSyY1yMj+AiAptzBLrvHsI3+t0d+QToir6keiBEy9LngkCOpDUm81uA==
+      npm-signature: null
+      attestations: null
+    dependencies:
+      ms: ^2.1.3
+    bin: null
+    scripts: null
+    optional_dependencies: null
+    published_at: '2025-09-13T17:25:19.732Z'
+  get-stream@5.2.0:
+    resolution:
+      tarball: https://registry.npmjs.org/get-stream/-/get-stream-5.2.0.tgz
+      shasum: '4966a1795ee5ace65e706c4b7beb71257d6e22d3'
+      size: 0
+      unpackedSize: 12397
+      signatures:
+      - keyid: SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA
+        sig: MEUCIQC2Ah8Hyc22v/tuQ454XU+KpJIOeO0qj5iUy1zyoWjfoQIgU8dETKrwXGOkPCXv+9R95XDCd36MbF+Op9z+Ga60ewQ=
+      npm-signature: "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfMGVdCRA9TVsSAnZWagAAjswQAJbRMkEomo1FYWd0s9QD\nBJ9yCq2Xw0q8L/9L23Gr19E3pU6cSx3QQvJUYQyiX8v0M6fUt57rF8B+C5Jq\nawcn7AposeDLVv8G1HD1gvcTX514W3qSTZAPDCK6cmVxMM1LvpwDXL35pJy9\nPJjvZefqf/WdCgWtWaugF0x9o+jz2OnXEUz4nbEwDbkcEan3AdqMNcYnUxEy\natGpbvxhEVDKkp6J0YAWK1jo0/iumu/SueCT+U+/HfA+m5zKK/x4J71OrApF\nHLt8S6I9czx7Z3Z8SQlRnJvGgdULTnX5tdCqfxiVtvRXXjwGVil51ZBqHUax\npbbCAqCmhL6QIXV5JlG2utfZMvOiKkAwc3VF4Ko1sYOANrTOIEDrEj18IuhF\niabWrw58fsxqJdwfkeLqcPpx2gDciHNBJ+/PdMSVEfUUmEySummVyvA/Cdjh\nGVvPuH0qyFRtQeft1fylRR7GibAbNEm6Ji2ASdmH4FZqJdNqX/8sKwQVB0/A\njYI3+RaSODL2EGvsRpMRfcTu/LSGETnnNrDJx/rteCOjoqJvcdsP3Y0zs82O\nemWmboF4U1FPjtFNqghN1U8AxE7MjRw+xOLzhdyztW6T4iJKCKOEQmeayrqS\nWqbsTuZ0O1H7g7hz2mt8WWFKL54IIGIzSRC1uQa18s2EB3NMAPQKJMyKOvUq\nRz7k\r\n=hjjZ\r\n-----END PGP SIGNATURE-----\r\n"
+      attestations: null
+    dependencies:
+      pump: ^3.0.0
+    bin: null
+    scripts:
+      test: xo && ava && tsd
+    optional_dependencies: null
+    published_at: '2020-08-09T21:06:37.591Z'
+  esbuild@0.28.1:
+    resolution:
+      tarball: https://registry.npmjs.org/esbuild/-/esbuild-0.28.1.tgz
+      shasum: ef45b4634c9c9d97a296aea4114a5f9840f95578
+      size: 0
+      unpackedSize: 146953
+      signatures:
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEUCIBTRVwOf68q3w281ABn5Vj3ofAv1y7uhJYdenAk0UeDrAiEAi2Glrtzbnngg0uXBgOmTQAzVxLX06IrbJm06Vuig3NQ=
+      npm-signature: null
+      attestations:
+        url: https://registry.npmjs.org/-/npm/v1/attestations/esbuild@0.28.1
+    dependencies: null
+    bin:
+      esbuild: bin/esbuild
+    scripts: null
+    optional_dependencies:
+      '@esbuild/linux-riscv64': '0.28.1'
+      '@esbuild/linux-x64': '0.28.1'
+      '@esbuild/openbsd-x64': '0.28.1'
+      '@esbuild/openharmony-arm64': '0.28.1'
+      '@esbuild/android-arm64': '0.28.1'
+      '@esbuild/sunos-x64': '0.28.1'
+      '@esbuild/android-x64': '0.28.1'
+      '@esbuild/freebsd-arm64': '0.28.1'
+      '@esbuild/netbsd-x64': '0.28.1'
+      '@esbuild/win32-arm64': '0.28.1'
+      '@esbuild/linux-mips64el': '0.28.1'
+      '@esbuild/darwin-x64': '0.28.1'
+      '@esbuild/linux-s390x': '0.28.1'
+      '@esbuild/openbsd-arm64': '0.28.1'
+      '@esbuild/netbsd-arm64': '0.28.1'
+      '@esbuild/linux-ia32': '0.28.1'
+      '@esbuild/linux-arm': '0.28.1'
+      '@esbuild/win32-x64': '0.28.1'
+      '@esbuild/aix-ppc64': '0.28.1'
+      '@esbuild/android-arm': '0.28.1'
+      '@esbuild/freebsd-x64': '0.28.1'
+      '@esbuild/linux-arm64': '0.28.1'
+      '@esbuild/linux-ppc64': '0.28.1'
+      '@esbuild/win32-ia32': '0.28.1'
+      '@esbuild/linux-loong64': '0.28.1'
+      '@esbuild/darwin-arm64': '0.28.1'
+    published_at: '2026-06-11T22:47:05.085Z'
+  undici-types@8.3.0:
+    resolution:
+      tarball: https://registry.npmjs.org/undici-types/-/undici-types-8.3.0.tgz
+      shasum: '44e9fc9f3244648cdea35e4f9bb2d681e9410809'
+      size: 0
+      unpackedSize: 118441
+      signatures:
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEYCIQDxMmf2PXGfhL72WiAZ3TCGjMAG/L20ToolKJIdndBObgIhAPyGtE6kuYtwHzoe3d2sAX1Y6Q7vM7CIJ/AzVVNEoxm1
+      npm-signature: null
+      attestations:
+        url: https://registry.npmjs.org/-/npm/v1/attestations/undici-types@8.3.0
+    dependencies: null
+    bin: null
+    scripts: null
+    optional_dependencies: null
+    published_at: '2026-05-14T17:06:13.732Z'
+  pend@1.2.0:
+    resolution:
+      tarball: https://registry.npmjs.org/pend/-/pend-1.2.0.tgz
+      shasum: '7a57eb550a6783f9115331fcf4663d5c8e007a50'
+      size: 0
+      unpackedSize: 0
+      signatures:
+      - keyid: SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA
+        sig: MEQCIBq82ez7WhlG491w47bTxPHdW8xsJQ5JEhWYFfQlGnPRAiAzIHmAjlphdODmnZIzI01dFNTMbMf9T2AAZAmtn3yGZg==
+      npm-signature: null
+      attestations: null
+    dependencies: null
+    bin: null
+    scripts:
+      test: node test.js
+    optional_dependencies: null
+    published_at: '2014-11-23T21:52:52.675Z'
+  once@1.4.0:
+    resolution:
+      tarball: https://registry.npmjs.org/once/-/once-1.4.0.tgz
+      shasum: '583b1aa775961d4b113ac17d9c50baef9dd76bd1'
+      size: 0
+      unpackedSize: 0
+      signatures:
+      - keyid: SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA
+        sig: MEQCIBoG/U/tJpr0WZlTEuYKTiY+IHcJ8q7ltkuQPJlL9q4ZAiB6nAD2IwFhsf3OOMThg/wNPiKveaMutTIScY9fya/n1g==
+      npm-signature: null
+      attestations: null
+    dependencies:
+      wrappy: '1'
+    bin: null
+    scripts:
+      test: tap test/*.js
+    optional_dependencies: null
+    published_at: '2016-09-06T21:11:09.367Z'
+  '@clack/core@1.4.3':
+    resolution:
+      tarball: https://registry.npmjs.org/@clack/core/-/core-1.4.3.tgz
+      shasum: '1e831974f811d733707ec650e58f690d7d74c5fa'
+      size: 0
+      unpackedSize: 65914
+      signatures:
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEUCIDe8mPkHy6CiwnWPs3Ngl26bcql/QK58yG6ocxtUGeYdAiEAjteorywVRdcNrW+mv8vR822qZ9lRHsp7uaRVWj/usIs=
+      npm-signature: null
+      attestations:
+        url: https://registry.npmjs.org/-/npm/v1/attestations/@clack%2fcore@1.4.3
+    dependencies:
+      fast-wrap-ansi: ^0.2.0
+      sisteransi: ^1.0.5
+    bin: null
+    scripts:
+      test: vitest run
+      build: unbuild
+    optional_dependencies: null
+    published_at: '2026-07-03T22:59:17.216Z'
+  picocolors@1.1.1:
+    resolution:
+      tarball: https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz
+      shasum: '3d321af3eab939b083c8f929a1d12cda81c26b6b'
+      size: 0
+      unpackedSize: 6373
+      signatures:
+      - keyid: SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA
+        sig: MEUCIQD1ga0Ghvdul0FY1X3tDEHWjLF2ImSjnhKBBPgfOq1CvAIgSrqciFjzA8uVTKSuA6NKBADmO/cxtGcYXQhHjD0U1Nw=
+      npm-signature: null
+      attestations: null
+    dependencies: null
+    bin: null
+    scripts: null
+    optional_dependencies: null
+    published_at: '2024-10-16T18:20:03.921Z'
+  pump@3.0.4:
+    resolution:
+      tarball: https://registry.npmjs.org/pump/-/pump-3.0.4.tgz
+      shasum: '1f313430527fa8b905622ebd22fe1444e757ab3c'
+      size: 0
+      unpackedSize: 8913
+      signatures:
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEQCIAHoVQplqH561W8ftyLVbYW7KJOOJQhXVuSGroGFXdZSAiBDTTBm56+UZUREeuztsi+bg8IAkZHPfGvohHxsTAbc9Q==
+      npm-signature: null
+      attestations: null
+    dependencies:
+      end-of-stream: ^1.1.0
+      once: ^1.3.1
+    bin: null
+    scripts:
+      test: node test-browser.js && node test-node.js
+    optional_dependencies: null
+    published_at: '2026-02-28T13:31:05.855Z'
+  ms@2.1.3:
+    resolution:
+      tarball: https://registry.npmjs.org/ms/-/ms-2.1.3.tgz
+      shasum: '574c8138ce1d2b5861f0b44579dbadd60c6615b2'
+      size: 0
+      unpackedSize: 6721
+      signatures:
+      - keyid: SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA
+        sig: MEYCIQCpp8dz4QhYMwrrNgFARRXozR4wAyDcUVNXEBw0PmSj+wIhALlCZH2KJyCo9qv/3CfMFsvx9bXKQNQBOqmLstIPXP2L
+      npm-signature: "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfz4WbCRA9TVsSAnZWagAA5A8P/jNowbVOl1ORENKivAXb\nQ3NncrkWHdRjUGeUhX89Ih3N+woNugnSTOEKACswARtqXMf5M1Iy8GODorDp\noz+pqU0HGU+KjLO/sL+TGxJJJAMfX3vhRZTHk5ZzKDi9s6iAM3nMeE5rwNUS\n7wprOzbKNE9hev82zLgfY8kF7UhxY09BH/GBS+kWGD3ViM8R5vl49JEfrvN9\nSKris0FTSP/YL1QrRNjvMMfGh9WhMOC/FLkJnIErcw2I8g/XmBOApjqM9KhG\n42/ls4gXuaUinNXC68wAbntxhHtJo2403NVmU7UJDDdulEBbTXZ18cKHt520\nUkRZp8piQb1m3QR8XPjvpnShlOutYdQJfjltY5z12Wfwj5OBVsurWeFtJRme\nBxn9pdrKW45doypT1Lc7LXoIftLBtToVtWRThEVihq4I9f4zpR9Uzc3qp1jU\nlEo9ndqf9rg9oVV8fSK+dIDuUUyp7NrI5uCfcUMfKEgwWortapNKNvMuHp7r\noZhuGRekRc1kG8YmsYfLKv3kRS8uiXa/jbwD4PkNGbev7KhEptCnGZm78z9k\nV0KOdaCU3Igo6rK23kgsAFhxDvMANHby3dLYQMbZOoqkZLv4qiPS/7raPOLc\n5q/ezwT2JZLWZlTbZnigAVuZ5aHmLb6QEuMLcIQaelDkH7XWCNpED8cM2pFX\nTllW\r\n=eZCP\r\n-----END PGP SIGNATURE-----\r\n"
+      attestations: null
+    dependencies: null
+    bin: null
+    scripts: null
+    optional_dependencies: null
+    published_at: '2020-12-08T13:54:35.223Z'
+  extract-zip@2.0.1:
+    resolution:
+      tarball: https://registry.npmjs.org/extract-zip/-/extract-zip-2.0.1.tgz
+      shasum: '663dca56fe46df890d5f131ef4a06d22bb8ba13a'
+      size: 0
+      unpackedSize: 10749
+      signatures:
+      - keyid: SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA
+        sig: MEYCIQCJOFiT/rLdl26pDYG+pWaGHDveH6TohQY6aFjJhqbBDQIhAJp0zXA270pd1Xwo2wevxHGaqdar4hSMlO1zoA9uyvQP
+      npm-signature: "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJe4IdNCRA9TVsSAnZWagAAgxAQAJJy5ouSkFuMWlCDsSeY\naoNA0q2l1Fc1AjGtB9bb0W/IJai4skOAkSPIBeUu1Rlk0ygbAXS8umtrU1Ag\nA1d0DF+hHwWDd3b3AWA5AlrWEqdZOwSejWcHf6EvXLj4hp3FQd6RT/Y9VgAU\nfqzVjCSgMtY4FpxXuYmkk0HfSmb1kqpUZH5wDlIypOFPnvSotL7RfHMU7eYc\noq325npL/3FgTv2S+zse/v/kSmZOK/HNP5XQP6lkHDgitFPrhXuKzwUD/MkQ\nV+utzko7J+w9B9Qb8r/eP4Lw++NjaLqMSKAYfq6O4OrEQqSC84f+cjO+C7qE\neaPgelpDa1vZsKJhssN+sh8WRRqI/nFyoyPFiI+Stao7tJ6hwpI33zp7Jee9\nTLdY9waLm2ttU2KHFyxDBZa9Qq/HzKKmCSjMKQvNo3h7s1YCeRb09Cs3D++i\nSe0797DqY/3asVc55HayZ3xO1iKi4qBepWmDosjkMIsMoj0h42B0Xu4cMfxc\nCSkERs1cHEZ6EHUWWkzxNhJAxrZHY2TY75I7yC+WY77ULu++nBZB1e5G5LzP\njYivHHaeVrBmUVzkc3JUjR1NCCvO4yN9ioRz6/xFoA39OgnsxaC+Db0fpRGI\n1NhGcZMue4/gRa4oIMcw9YwP5W5uAt9V/NQrIizRPnJOhXlR5JwBl/zShtbo\nukYN\r\n=BDoG\r\n-----END PGP SIGNATURE-----\r\n"
+      attestations: null
+    dependencies:
+      '@types/yauzl': ^2.9.1
+      get-stream: ^5.1.0
+      yauzl: ^2.10.0
+      debug: ^4.1.1
+    bin:
+      extract-zip: cli.js
+    scripts:
+      lint: yarn lint:js && yarn lint:ts && yarn tsd
+      test: yarn lint && ava
+      tsd: tsd
+      ava: ava
+      lint:ts: eslint --config .eslintrc.typescript.js --ext .ts .
+      coverage: nyc ava
+      lint:js: eslint .
+    optional_dependencies:
+      '@types/yauzl': ^2.9.1
+    published_at: '2020-06-10T07:10:04.849Z'
+  end-of-stream@1.4.5:
+    resolution:
+      tarball: https://registry.npmjs.org/end-of-stream/-/end-of-stream-1.4.5.tgz
+      shasum: '7344d711dea40e0b74abc2ed49778743ccedb08c'
+      size: 0
+      unpackedSize: 6295
+      signatures:
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEUCIQDLSRFs7dL/0XPUskLFlHhNIehbW3Nid6/evQJVWRFdPQIgEBLKBFvlnsMDG1xueTbiEt1xhahVAE01AOgQe83MnOU=
+      npm-signature: null
+      attestations: null
+    dependencies:
+      once: ^1.4.0
+    bin: null
+    scripts:
+      test: node test.js
+    optional_dependencies: null
+    published_at: '2025-06-16T13:29:00.574Z'
+  wrappy@1.0.2:
+    resolution:
+      tarball: https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz
+      shasum: b5243d8f3ec1aa35f1364605bc0d1036e30ab69f
+      size: 0
+      unpackedSize: 0
+      signatures:
+      - keyid: SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA
+        sig: MEQCIHtPpKlaDF3QN9vNEImDylgjhVgE1cPX5dxgADkO3cbOAiBDRht6eiKjXoYA0jCizl4yJnAJLrUoRkZtth0Uw0e5aQ==
+      npm-signature: null
+      attestations: null
+    dependencies: {}
+    bin: null
+    scripts:
+      test: tap --coverage test/*.js
+    optional_dependencies: null
+    published_at: '2016-05-17T23:30:52.415Z'
+  '@types/node@26.1.2':
+    resolution:
+      tarball: https://registry.npmjs.org/@types/node/-/node-26.1.2.tgz
+      shasum: da79708f1f9c6294f4cdec8f455a3032b028808a
+      size: 0
+      unpackedSize: 2445007
+      signatures:
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEUCIQDOTBld5paiUKoEN6A7qMlQFGnMiIXHnR8g8xjjXZFhAAIgWOeab+dc6bWfVzJunx7+9quhqx50qP8Yakre1YLUgJ0=
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEUCIQC99mzMEtWxgvG6+nb1cA23+PnLc2ZFeSxK1fv3XjhzhwIgTvty+C9ADcBtpa4c3RmvWA30D6ARyc561BGu/vySaU0=
+      npm-signature: null
+      attestations: null
+    dependencies:
+      undici-types: ~8.3.0
+    bin: null
+    scripts: {}
+    optional_dependencies: null
+    published_at: '2026-07-27T17:32:14.992Z'
+  buffer-crc32@0.2.13:
+    resolution:
+      tarball: https://registry.npmjs.org/buffer-crc32/-/buffer-crc32-0.2.13.tgz
+      shasum: '0d333e3f00eac50aa1454abd30ef8c2a5d9a7242'
+      size: 0
+      unpackedSize: 0
+      signatures:
+      - keyid: SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA
+        sig: MEQCICRPfOR/yOeLkfLBMEJZkx44iT+mxS9dbyITt9TNyXnAAiASx9YpL1mGxqfrbima80cFHGmlncIf30VSBs3msuBOEg==
+      npm-signature: null
+      attestations: null
+    dependencies: {}
+    bin: null
+    scripts:
+      test: tap tests/*.test.js
+    optional_dependencies: {}
+    published_at: '2016-11-22T01:28:28.865Z'
+  '@clack/prompts@1.7.0':
+    resolution:
+      tarball: https://registry.npmjs.org/@clack/prompts/-/prompts-1.7.0.tgz
+      shasum: '2d6ced363a608ba23f6b9611205b8306c85bbf0d'
+      size: 0
+      unpackedSize: 116266
+      signatures:
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEQCIHxlqBDn4497LtMsbrH+HBHyY/kZwdT1LNugy8/9L+hcAiBC7L88ikIWwqcRBuhfaZczYXtYt2/UMDp5Xgxt1/mzKA==
+      npm-signature: null
+      attestations:
+        url: https://registry.npmjs.org/-/npm/v1/attestations/@clack%2fprompts@1.7.0
+    dependencies:
+      fast-string-width: ^3.0.2
+      fast-wrap-ansi: ^0.2.0
+      sisteransi: ^1.0.5
+      '@clack/core': '1.4.3'
+    bin: null
+    scripts:
+      build: unbuild
+      test: vitest run
+    optional_dependencies: null
+    published_at: '2026-07-03T22:59:17.556Z'
+  '@esbuild/win32-x64@0.28.1':
+    resolution:
+      tarball: https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.28.1.tgz
+      shasum: '10064ee44f4347b90c9a02b446bbf80a91632b12'
+      size: 0
+      unpackedSize: 11671045
+      signatures:
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEYCIQDFa4LDZ6XU/P67KHhMnMDIN82PhSIHE+D9lwFW8OrhigIhAKrOwo2fBFSRe+5G8Fabx719Wz9uhqMxUvYAy3uqnKMJ
+      npm-signature: null
+      attestations:
+        url: https://registry.npmjs.org/-/npm/v1/attestations/@esbuild%2fwin32-x64@0.28.1
+    dependencies: null
+    bin: null
+    scripts: null
+    optional_dependencies: null
+    published_at: '2026-06-11T22:46:52.393Z'
+  '@types/node@25.9.5':
+    resolution:
+      tarball: https://registry.npmjs.org/@types/node/-/node-25.9.5.tgz
+      shasum: '0fefc09e6e82e94cde291bacf43522e989eb01a4'
+      size: 0
+      unpackedSize: 2392887
+      signatures:
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEUCIQCVhy1C9/kCcy2mEOTIi1voHfk8uAf1hORyiorAqiVARAIgKO8OOQqSk6JEQSUwyy4YCtA/0wqhktcsUEux8g28yoA=
+      npm-signature: null
+      attestations: null
+    dependencies:
+      undici-types: '>=7.24.0 <7.24.7'
+    bin: null
+    scripts: {}
+    optional_dependencies: null
+    published_at: '2026-07-08T06:47:58.834Z'
+  fast-string-truncated-width@3.0.3:
+    resolution:
+      tarball: https://registry.npmjs.org/fast-string-truncated-width/-/fast-string-truncated-width-3.0.3.tgz
+      shasum: '23afe0da67d752ca0727538f1e6967759728ce49'
+      size: 0
+      unpackedSize: 12139
+      signatures:
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEQCIC1aWHwG2MkJGYyrxKWiamDJUzyFx4Z25SZ+HT2jblEXAiBsTxoT5jZM4CGIJ46th7MijM4MTx+je2ao5/5ao1H5aw==
+      npm-signature: null
+      attestations: null
+    dependencies: null
+    bin: null
+    scripts:
+      benchmark: tsex benchmark
+      clean: tsex clean
+      compile:watch: tsex compile --watch
+      prepublishOnly: tsex prepare
+      compile: tsex compile
+      test:watch: tsex test --watch
+      benchmark:watch: tsex benchmark --watch
+      test: tsex test
+    optional_dependencies: null
+    published_at: '2025-09-30T19:48:51.801Z'
+  fd-slicer@1.1.0:
+    resolution:
+      tarball: https://registry.npmjs.org/fd-slicer/-/fd-slicer-1.1.0.tgz
+      shasum: '25c7c89cb1f9077f8891bbe61d8f390eae256f1e'
+      size: 0
+      unpackedSize: 29813
+      signatures:
+      - keyid: SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA
+        sig: MEUCIQCEs/HydM1vBon+L9Ug3SiKrg8iuhCZP0XLtLqGcgmgtQIgAWc6ICW4U5iWV9f9XZxRoml3qFbh2vy/wzk5WuS3xko=
+      npm-signature: "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbFHmXCRA9TVsSAnZWagAA/hEQAJ2bmvTYImK9LLqJ9M8S\nAWfPQ7ku8pZHZzgDQGdX6JthN+Xc+ewMA05BVF3SNd1iqg+YtsQvbDyCvVzL\nsVpzti9zrtrfmaANmTVbhLPYqZDKrcaMyd3ZXHIY3lFLWjGFPtJQX3xo9Elc\n5uFHu2UMyqxE8gEkIdw0adIOrMy7bJRIrOtRZXe4TvR1yT7gLCO7hljxZCTy\njnBnWwvD8FZPGDQHbruAP79aN7XyZbEFdUS8RVA2WssNrJiibgYNKzC3e4Vn\n19B8avPj30hFRWfyZfcE3gfA2Ys0iMYmaztAAhb8OcpNMZntqgU1Uacc4MZk\nTFzZ3l53LsiFuPdhkLVh0IcO8CKBnjIV1+u2PSoyl+MGkqkPBiDakVm4n16M\npaLRa4lYXYNKYIa3jPwQa39opeeXotVQbWCHb515cK1YS22kGVrNQ3IpPx/5\nKfF6Tv2YA9Lc3oApemhFO7megt1nI+M215lWWOf2bhCeFzlk0l5A7mqyQM7O\n2FemAc+t+OP3LiDwBZOTG5Zxjbd3vVRnyLsYZ9CU5hKsIQQxn4HTJLBuvYy3\nEm0yutoHhvDGKoDCDE+khjokdpbRP9FNSoaTeXO/zm5PtuGVBtywkDa6EQ2g\nZSITEJsDevpLTI33bYhkeciFqEYSLWh3tjvIEV9immHyZF0z8Ldv1SjkgzRq\no4dR\r\n=lCaP\r\n-----END PGP SIGNATURE-----\r\n"
+      attestations: null
+    dependencies:
+      pend: ~1.2.0
+    bin: null
+    scripts:
+      test-travis: istanbul cover node_modules/mocha/bin/_mocha --report lcovonly -- --timeout 10000 --reporter spec --check-leaks test/test.js
+      test-cov: istanbul cover node_modules/mocha/bin/_mocha -- --reporter dot --check-leaks test/test.js
+      test: mocha --reporter spec --check-leaks
+    optional_dependencies: null
+    published_at: '2018-06-03T23:28:22.683Z'
+  fast-wrap-ansi@0.2.2:
+    resolution:
+      tarball: https://registry.npmjs.org/fast-wrap-ansi/-/fast-wrap-ansi-0.2.2.tgz
+      shasum: '95e952a0145bce3f59ad56e179f84c48d4072935'
+      size: 0
+      unpackedSize: 10710
+      signatures:
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEUCIQD+O4Xmm+0pdA85J6Vzpo+2ubQOmGMzd+YWO6eMihPXZwIgS/aY0qvr3jU9iV3zvBR7//F0w+pgF3C6tMmtDdJ74yc=
+      npm-signature: null
+      attestations:
+        url: https://registry.npmjs.org/-/npm/v1/attestations/fast-wrap-ansi@0.2.2
+    dependencies:
+      fast-string-width: ^3.0.2
+    bin: null
+    scripts:
+      lint:js: eslint src test
+      test: vitest run
+      lint:types: npx tsc --noEmit -p tsconfig.test.json
+      lint: npm run lint:js && npm run lint:format && npm run lint:types
+      lint:format: prettier --check src test
+      build: tsc
+      format: prettier --write src test
+    optional_dependencies: null
+    published_at: '2026-05-19T15:07:02.121Z'
+  sisteransi@1.0.5:
+    resolution:
+      tarball: https://registry.npmjs.org/sisteransi/-/sisteransi-1.0.5.tgz
+      shasum: '134d681297756437cc05ca01370d3a7a571075ed'
+      size: 0
+      unpackedSize: 6791
+      signatures:
+      - keyid: SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA
+        sig: MEYCIQCnoA/ZOotLkb4HXSFr40n2KIUj1P42UEGRQ1Ju19roFAIhAMFyh51Ls36i0bGRoYDlLiKwZ15wtPD68+SvlksLTmUB
+      npm-signature: "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJechnGCRA9TVsSAnZWagAA9YQP/ArJNzkeRNIp5Jpmiycb\nP/43QdysDmwg28S21o+qpu9jmYGmILOtsg+KMKDAjF8XTtuXO3ndGNE4tL1S\nMrfNwgAqYsgvhNrZlmr1riXkQvroVs7ICBlhpT0g3qEYnryihXOzH7twYcgM\n2R5e0KfHUQ7qmH2er15qYzBzHtwx4JVfp+uwFL3Rl0VIgSVjcTzrlPflH8+U\ngfEMFXbw7L1Ap2muDpxVPMD2Y+oyMwQ+2TNtkYzwpRIc1jfwgYWseAWo12tg\nt6MzI0iBPsITgcB6mTj4QlYPasiDd6yBbwEXTUbwBur6kIOyh2cf2XJEoTZi\nA18No+ivhPt8zJY7ukvDnGNqSi700SyOsz7vS33rx6ITMz7dWvvmCS8hkFUx\nb1Y/xC9jSgdIKinS3V3rkHTrXiDk9+hsAGSuLGDf2vOkBzKHgLR8Ejh+OE4R\ngQWQBOmpRQQdilmhHPuZpMhc05o4ffy9RGmVXSnsTx5vnRTKSANrowW/UGBm\nd6SwGBg1ze+/sUxtlACaI5zCBsaicEoZFYBL03HfiF7NZNOwECCZ60BNfE+F\nuOUrEBE4TKKoB0iSsgi1F3PXLok/gNNDB/u9rWczaFq8g4VC16AOvNBa1yQh\nNqpTrwAsZ2YdlDkcpA3ZVsqRQJElYgn5EoWmSmA4ktNU+XXl12OdLVnovvc2\nsdfZ\r\n=sznn\r\n-----END PGP SIGNATURE-----\r\n"
+      attestations: null
+    dependencies: null
+    bin: null
+    scripts:
+      test: tape test/*.js | tap-spec
+    optional_dependencies: null
+    published_at: '2020-03-18T12:53:26.602Z'
+  yauzl@2.10.0:
+    resolution:
+      tarball: https://registry.npmjs.org/yauzl/-/yauzl-2.10.0.tgz
+      shasum: c7eb17c93e112cb1086fa6d8e51fb0667b79a5f9
+      size: 0
+      unpackedSize: 66204
+      signatures:
+      - keyid: SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA
+        sig: MEQCIEUZ5+w7fNwaAEsEJNd+8V+QaBdI3+wLofpLbc+EbP/LAiB4H1uLiLMnNz7T5FQZiw96sdvebEPlec0e9IX3XvrE7g==
+      npm-signature: null
+      attestations: null
+    dependencies:
+      fd-slicer: ~1.1.0
+      buffer-crc32: ~0.2.3
+    bin: null
+    scripts:
+      test-travis: istanbul cover --report lcovonly test/test.js
+      test-cov: istanbul cover test/test.js
+      test: node test/test.js
+    optional_dependencies: null
+    published_at: '2018-07-03T04:00:33.361Z'
+  undici-types@7.24.6:
+    resolution:
+      tarball: https://registry.npmjs.org/undici-types/-/undici-types-7.24.6.tgz
+      shasum: '61275b485d7fd4e9d269c7cf04ec2873c9cc0f91'
+      size: 0
+      unpackedSize: 116546
+      signatures:
+      - keyid: SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U
+        sig: MEQCIGOFusMm+aShu8iACeUDxP8zYzunQy5UogvjUqMvDs6/AiAqcul1J1r3maLfSzkiGQ6r9sN+MtPdwgrXVLVcRDvL9g==
+      npm-signature: null
+      attestations:
+        url: https://registry.npmjs.org/-/npm/v1/attestations/undici-types@7.24.6
+    dependencies: null
+    bin: null
+    scripts: null
+    optional_dependencies: null
+    published_at: '2026-03-25T16:01:36.357Z'
